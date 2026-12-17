@@ -1,0 +1,1 @@
+-keep class com.labib.apexamp.nativebridge.** { *; }
